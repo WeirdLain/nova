@@ -1,0 +1,21 @@
+.status-dot {
+  display: inline-block;
+  flex-shrink: 0;
+  border-radius: var(--r-full);
+  transition: background-color var(--t-med) var(--ease);
+}
+.status-dot--ring {
+  box-shadow: 0 0 0 3px var(--dot-ring, var(--bg-surface));
+}
+.status-dot--online {
+  background: var(--status-online);
+}
+.status-dot--idle {
+  background: var(--status-idle);
+}
+.status-dot--dnd {
+  background: var(--status-dnd);
+}
+.status-dot--offline {
+  background: var(--status-offline);
+}

@@ -1,0 +1,48 @@
+.recent-sends {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+}
+.recent-send {
+  display: grid;
+  grid-template-columns: 48px minmax(120px, 220px) 1fr;
+  align-items: baseline;
+  gap: var(--sp-3);
+  padding: var(--sp-2) 0;
+  border-top: 1px solid var(--border);
+  font-size: var(--fs-sm);
+}
+.recent-send:first-child {
+  border-top: none;
+}
+.recent-send__time {
+  color: var(--text-faint);
+  font-variant-numeric: tabular-nums;
+}
+.recent-send__title {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.recent-send__people {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-2);
+}
+.delivery {
+  padding: 2px 8px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+.delivery--ok {
+  border-color: var(--success);
+  color: var(--success);
+}
+.delivery--bad {
+  border-color: var(--danger);
+  color: var(--danger);
+}

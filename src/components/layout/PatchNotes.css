@@ -1,0 +1,37 @@
+.patch-notes {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-5);
+  max-height: 60vh;
+  overflow-y: auto;
+}
+.patch-notes__release + .patch-notes__release {
+  padding-top: var(--sp-4);
+  border-top: 1px solid var(--border);
+}
+.patch-notes__head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--sp-3);
+}
+.patch-notes__head h3 {
+  font-size: var(--fs-lg);
+}
+.patch-notes__title {
+  margin: 2px 0 var(--sp-2);
+  color: var(--text-muted);
+}
+.patch-notes__sub {
+  margin-top: var(--sp-2);
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  color: var(--text-muted);
+}
+.patch-notes ul {
+  margin: 0;
+  padding-left: 1.2em;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}

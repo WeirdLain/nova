@@ -1,0 +1,31 @@
+/* Parent qui définit l'espace disponible */
+.frame-box {
+  container-type: size;
+  display: grid;
+  place-items: center;
+  min-height: 0;
+}
+
+.frame {
+  --ratio: 1.333;
+  position: relative;
+  /* Le plus grand rectangle aux bonnes proportions qui tient dans le parent */
+  width: min(100cqw, calc(100cqh * var(--ratio)));
+  aspect-ratio: var(--ratio);
+  overflow: hidden;
+  background: #000;
+  container-type: inline-size;
+}
+.frame--fill {
+  width: 100%;
+  height: 100%;
+  aspect-ratio: auto;
+}
+.frame__media {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  user-select: none;
+}

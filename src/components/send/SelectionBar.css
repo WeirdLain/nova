@@ -1,0 +1,38 @@
+.selection-bar {
+  position: absolute;
+  left: 50%;
+  bottom: 20px;
+  z-index: 40;
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3);
+  padding: 8px 8px 8px 12px;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--r-full);
+  background: var(--bg-elevated);
+  box-shadow: var(--shadow-lg);
+  translate: -50% 0;
+  animation: rise-in var(--t-med) var(--ease);
+}
+.selection-bar__avatars {
+  display: flex;
+}
+.selection-bar__avatar {
+  display: inline-flex;
+  margin-left: -8px;
+  border-radius: var(--r-full);
+  box-shadow: 0 0 0 2px var(--bg-elevated);
+}
+.selection-bar__avatar:first-child {
+  margin-left: 0;
+}
+.selection-bar__text {
+  white-space: nowrap;
+  color: var(--text-muted);
+}
+.selection-bar__text strong {
+  color: var(--text);
+}
+.selection-bar .btn--primary {
+  border-radius: var(--r-full);
+}

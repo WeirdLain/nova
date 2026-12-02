@@ -1,0 +1,67 @@
+.menu {
+  position: relative;
+  display: inline-flex;
+}
+.menu__panel {
+  position: absolute;
+  z-index: 50;
+  min-width: 200px;
+  padding: 6px;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--r-md);
+  box-shadow: var(--shadow-lg);
+  animation: pop-in var(--t-med) var(--ease);
+}
+.menu__panel--bottom {
+  top: calc(100% + 6px);
+  transform-origin: top;
+}
+.menu__panel--top {
+  bottom: calc(100% + 6px);
+  transform-origin: bottom;
+}
+.menu__panel--right {
+  right: 0;
+}
+.menu__panel--left {
+  left: 0;
+}
+.menu__item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 8px 10px;
+  border: none;
+  border-radius: var(--r-sm);
+  background: transparent;
+  color: var(--text);
+  font-size: var(--fs-md);
+  text-align: left;
+  transition: background-color var(--t-fast) var(--ease);
+}
+.menu__item svg {
+  color: var(--text-muted);
+}
+.menu__item:hover {
+  background: var(--accent);
+  color: #fff;
+}
+.menu__item:hover svg {
+  color: #fff;
+}
+.menu__item--danger {
+  color: var(--danger);
+}
+.menu__item--danger svg {
+  color: var(--danger);
+}
+.menu__item--danger:hover {
+  background: var(--danger);
+}
+.menu__separator {
+  height: 1px;
+  margin: 6px 4px;
+  background: var(--border);
+}

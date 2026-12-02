@@ -1,0 +1,12 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "Fenêtre principale et fenêtres flottantes",
+  "windows": [
+    "main",
+    "popup-*"
+  ],
+  "permissions": [
+    "core:default"
+  ]
+}

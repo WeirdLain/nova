@@ -1,0 +1,73 @@
+/* Fenêtre flottante : fond totalement transparent autour du contenu */
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+  background: transparent !important;
+}
+
+.popup-root {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  cursor: pointer;
+  opacity: 0;
+  transform: scale(0.94);
+  transition:
+    opacity 220ms ease-out,
+    transform 220ms ease-out;
+}
+.popup-root--visible {
+  opacity: 1;
+  transform: scale(1);
+}
+.popup-root--leaving {
+  opacity: 0;
+  transform: scale(0.97);
+  transition-duration: 250ms;
+}
+/* Le contenu tel quel : angles droits, et la transparence d'un GIF ou PNG reste transparente */
+.popup-root .frame {
+  border-radius: 0;
+  background: transparent;
+}
+
+/* Barre fine qui se vide pendant la durée d'affichage */
+.popup-root__progress {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 3px;
+  background: rgba(255, 255, 255, 0.85);
+  transform-origin: left;
+  transform: scaleX(1);
+}
+.popup-root--visible .popup-root__progress {
+  animation: popup-progress linear forwards;
+}
+@keyframes popup-progress {
+  to {
+    transform: scaleX(0);
+  }
+}
+
+/* Nom de l'ami qui envoie */
+.popup-root__sender {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  max-width: calc(100% - 16px);
+  padding: 2px 8px;
+  border-radius: 6px;
+  background: rgba(0, 0, 0, 0.6);
+  color: #fff;
+  font: 600 12px/1.5 "Segoe UI", system-ui, sans-serif;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}

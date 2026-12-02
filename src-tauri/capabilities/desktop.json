@@ -1,0 +1,17 @@
+{
+  "identifier": "desktop-capability",
+  "platforms": [
+    "windows"
+  ],
+  "windows": [
+    "main"
+  ],
+  "permissions": [
+    "updater:default",
+    "process:allow-restart",
+    "autostart:default",
+    "notification:default",
+    "core:webview:allow-set-webview-zoom"
+  ],
+  "description": "Fenêtre principale : mises à jour, démarrage avec Windows, notifications"
+}

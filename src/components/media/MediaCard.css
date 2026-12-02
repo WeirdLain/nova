@@ -1,0 +1,118 @@
+.media-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: var(--r-md);
+  overflow: hidden;
+  transition: border-color var(--t-fast) var(--ease);
+}
+.media-card:hover {
+  border-color: var(--border-strong);
+}
+.media-card--selected,
+.media-card--selected:hover {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 1px var(--accent);
+}
+
+.media-card__main {
+  position: relative;
+  display: block;
+  padding: 0;
+  border: none;
+  background: none;
+}
+
+.media-card__kind {
+  position: absolute;
+  top: 6px;
+  left: 6px;
+  padding: 1px 6px;
+  border-radius: 4px;
+  background: rgba(0, 0, 0, 0.6);
+  font-size: 10.5px;
+  font-weight: 700;
+  color: #fff;
+}
+
+/* « Envoyer » au survol */
+.media-card__send {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  background: rgba(0, 0, 0, 0.45);
+  color: #fff;
+  font-weight: 600;
+  opacity: 0;
+  transition: opacity var(--t-fast) var(--ease);
+}
+.media-card:hover .media-card__send {
+  opacity: 1;
+}
+
+.media-card__check {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  display: grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  border-radius: var(--r-full);
+  background: var(--accent);
+  color: #fff;
+}
+
+.media-card__footer {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  padding: 6px 6px 6px 10px;
+}
+.media-card__title {
+  flex: 1;
+  min-width: 0;
+  font-size: var(--fs-sm);
+}
+.media-card__icon {
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  border: none;
+  border-radius: var(--r-sm);
+  background: transparent;
+  color: var(--text-faint);
+  transition:
+    color var(--t-fast) var(--ease),
+    background-color var(--t-fast) var(--ease);
+}
+.media-card__icon:hover {
+  background: var(--bg-hover);
+  color: var(--text);
+}
+.media-card__icon--fav,
+.media-card__icon--fav:hover {
+  color: var(--warning);
+}
+.media-card__icon--fav svg {
+  fill: currentColor;
+}
+.media-card__icon--delete:hover {
+  color: var(--danger);
+}
+
+.media-card--compact {
+  border-radius: var(--r-sm);
+}
+
+/* Grille de contenus réutilisable */
+.media-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: var(--sp-3);
+}

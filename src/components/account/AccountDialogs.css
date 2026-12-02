@@ -1,0 +1,39 @@
+.recovery {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3);
+  margin-bottom: var(--sp-3);
+}
+.recovery__code {
+  flex: 1;
+  margin: 0;
+  padding: var(--sp-3) var(--sp-4);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--r-md);
+  background: var(--bg-base);
+  font-family: Consolas, "Cascadia Mono", monospace;
+  font-size: var(--fs-lg);
+  letter-spacing: 0.06em;
+  text-align: center;
+}
+.recovery__confirm {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+  margin-top: var(--sp-4);
+  cursor: pointer;
+}
+.recovery__confirm input {
+  accent-color: var(--accent);
+}
+
+.account-form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-3);
+}
+.account-form__error {
+  margin: 0;
+  color: var(--danger);
+  font-size: var(--fs-sm);
+}

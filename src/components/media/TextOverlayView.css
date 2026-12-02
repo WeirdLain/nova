@@ -1,0 +1,37 @@
+.text-overlay {
+  position: absolute;
+  max-width: 92%;
+  transform: translate(-50%, -50%);
+  font-family: Impact, "Arial Black", "Segoe UI", sans-serif;
+  font-weight: 900;
+  line-height: 1.05;
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 0.01em;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  pointer-events: none;
+}
+
+/* Ombre portée : lisible sur tous les fonds */
+.text-overlay--shadow {
+  text-shadow:
+    0 0.04em 0.06em rgba(0, 0, 0, 0.9),
+    0 0 0.25em rgba(0, 0, 0, 0.7);
+}
+
+/* Contour noir façon « mème » */
+.text-overlay--outline {
+  -webkit-text-stroke: 0.09em #000;
+  paint-order: stroke fill;
+}
+
+.text-overlay--editable {
+  pointer-events: auto;
+  cursor: grab;
+  outline: 1px dashed rgba(255, 255, 255, 0.5);
+  outline-offset: 4px;
+}
+.text-overlay--dragging {
+  cursor: grabbing;
+}

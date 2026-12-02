@@ -1,0 +1,20 @@
+/* Mise en page principale de la fenêtre */
+.app {
+  display: flex;
+  background: var(--bg-base);
+  height: 100vh;
+  overflow: hidden;
+}
+.app__main {
+  position: relative;
+  flex: 1;
+  min-width: 0;
+  height: 100%;
+  overflow: hidden;
+  background: var(--bg-base);
+}
+
+/* Écran d'attente pendant la vérification de la session */
+.app--loading {
+  background: var(--bg-base);
+}
